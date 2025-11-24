@@ -2,7 +2,9 @@
 
 FieldBook is a modern, premium platform designed for booking soccer fields with ease. It offers a seamless experience for users to find, view, and reserve world-class pitches, while providing facility managers with a robust dashboard to manage bookings.
 
-![FieldBook Hero](public/hero-placeholder.png)
+Admin for login in the website
+Email : admin@fieldbook.com
+password : admin123
 
 ## ✨ Features
 
